@@ -1,0 +1,15 @@
+
+# Binaries
+*.exe
+*.o
+*.out
+*.app
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
